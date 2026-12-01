@@ -16,7 +16,7 @@
                 "args":"",
                 "args_list":[
                     " --lfmgr LF_MGR_IP --local_lf_report_dir REPORT_PATH --test_duration 60s --polling_interval 5s --upstream_port UPSTREAM_PORT ",
-                    " use_ssid_idx=0 --radio 'radio==1.2.wiphy0,stations==19,ssid==SSID_USED,ssid_pw==SSID_PW_USED,security==SECURITY_USED,wifi_mode==17,wifi_settings==wifi_settings,enable_flags==(wpa2_enable|80211u_enable)' ",
+                    " use_ssid_idx=0 --radio 'radio==1.2.wiphy0,stations==36,ssid==SSID_USED,ssid_pw==SSID_PW_USED,security==SECURITY_USED,wifi_mode==17,wifi_settings==wifi_settings,enable_flags==(wpa2_enable|80211u_enable)' ",
                     " --endp_type lf_udp --rates_are_totals --side_a_min_bps=200000000 --side_b_min_bps=300000000",
                     " --test_rig TEST_RIG --test_tag 'TEST_L3_2G_MTK7996_W0'",
                     " --dut_model_num  USE_DUT_NAME --dut_sw_version DUT_SW --dut_hw_version DUT_HW --dut_serial_num DUT_SN"
@@ -29,7 +29,7 @@
                 "args":"",
                 "args_list":[
                     " --lfmgr LF_MGR_IP --local_lf_report_dir REPORT_PATH --test_duration 60s --polling_interval 5s --upstream_port UPSTREAM_PORT ",
-                    " use_ssid_idx=1 --radio 'radio==1.2.wiphy1,stations==19,ssid==SSID_USED,ssid_pw==SSID_PW_USED,security==SECURITY_USED,wifi_mode==18,wifi_settings==wifi_settings,enable_flags==(wpa2_enable|80211u_enable)' ",
+                    " use_ssid_idx=1 --radio 'radio==1.2.wiphy1,stations==36,ssid==SSID_USED,ssid_pw==SSID_PW_USED,security==SECURITY_USED,wifi_mode==18,wifi_settings==wifi_settings,enable_flags==(wpa2_enable|80211u_enable)' ",
                     " --endp_type lf_udp --rates_are_totals --side_a_min_bps=200000000 --side_b_min_bps=300000000",
                     " --test_rig TEST_RIG --test_tag 'TEST_L3_5G_MTK7996_W1'",
                     " --dut_model_num  USE_DUT_NAME --dut_sw_version DUT_SW --dut_hw_version DUT_HW --dut_serial_num DUT_SN"
@@ -42,7 +42,7 @@
                 "args":"",
                 "args_list":[
                     " --lfmgr LF_MGR_IP --local_lf_report_dir REPORT_PATH --test_duration 60s --polling_interval 5s --upstream_port UPSTREAM_PORT ",
-                    " use_ssid_idx=2 --radio 'radio==1.2.wiphy2,stations==19,ssid==SSID_USED,ssid_pw==SSID_PW_USED,security==SECURITY_USED,wifi_mode==19,wifi_settings==wifi_settings,enable_flags==(use-wpa3|80211u_enable)' ",
+                    " use_ssid_idx=2 --radio 'radio==1.2.wiphy2,stations==36,ssid==SSID_USED,ssid_pw==SSID_PW_USED,security==SECURITY_USED,wifi_mode==19,wifi_settings==wifi_settings,enable_flags==(use-wpa3|80211u_enable)' ",
                     " --endp_type lf_udp --rates_are_totals --side_a_min_bps=200000000 --side_b_min_bps=300000000",
                     " --test_rig TEST_RIG --test_tag 'TEST_L3_6G_MTK7996_W2'",
                     " --dut_model_num  USE_DUT_NAME --dut_sw_version DUT_SW --dut_hw_version DUT_HW --dut_serial_num DUT_SN"
