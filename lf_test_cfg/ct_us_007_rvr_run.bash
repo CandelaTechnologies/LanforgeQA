@@ -17,7 +17,7 @@ echo "Running RVR tests"
 ./ct_tests_json/ct_us_007/ct_perf_rvr/ct_perf_rvr_5g_W1_W3_UDP_tx_rx.json:ct_perf_rvr_5g_W1_W3_UDP_tx_rx,\
 ./ct_tests_json/ct_us_007/ct_perf_rvr/ct_perf_rvr_2g_W0_W3_UDP_rx.json:ct_perf_rvr_2g_W0_W3_UDP_rx,\
 ./ct_tests_json/ct_us_007/ct_perf_rvr/ct_perf_rvr_2g_W0_W3_UDP_tx.json:ct_perf_rvr_2g_W0_W3_UDP_tx,\
-./ct_tests_json/ct_us_007/ct_perf_rvr/ct_perf_rvr_2g_W0_W3_UDP_tx_rx.json:ct_perf_rvr_2g_W0_W3_UDP_tx_rx,\
+./ct_tests_json/ct_us_007/ct_perf_rvr/ct_perf_rvr_2g_W0_W3_UDP_tx_rx.json:ct_perf_rvr_2g_W0_W3_UDP_tx_rx \
 --path /home/lanforge/html-reports/ct_us_007 \
 --log_level debug \
 --production
